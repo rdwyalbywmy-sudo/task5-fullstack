@@ -1,0 +1,33 @@
+/* Task 1: write your external CSS here */
+body{
+      background: #f4f6fb;
+
+    }
+    .card{
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 40px auto;
+      text-align: center;
+
+    }
+    #ticket{
+      width: 360px;
+      padding: 24px;
+      border: 2px solid #d5dbe8;
+      border-radius: 16px;
+      background: #ffffff;
+    }
+    h1{
+      color: #0a0f1f;
+    }
+    .subtitle{
+      color: #5b6478;
+    }
+    .badge{
+      display: inline-block;
+      background: #d9f7fc;
+      color: #0a0f1f;
+      border-radius: 20px;
+      padding: 4px 14px;
+    }
+
+  /* External CSS is the easiest for me because I write the style once and use it in every page.*/
