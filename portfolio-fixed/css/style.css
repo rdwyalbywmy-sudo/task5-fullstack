@@ -1,0 +1,265 @@
+.site-header {
+    background-color: #EAE6DF;
+    padding: 0px;
+    border: 1px #F6F5F3 solid;
+    max-width: 700px;
+    margin: 24px auto;
+    border-radius: 8px;
+}
+
+.site-header h1 {
+    color: #3B2F2F;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    display: inline-block;
+    text-align: right;
+    line-height: 1.5;
+    margin-left: 24px;
+}
+
+.site-header nav {
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    
+
+}
+
+
+.site-header h1 , nav {
+    margin-left: 60px;
+}
+
+.site-header nav a {
+    color: #1f1406e0;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.site-header nav a:hover {
+    color: #BD8C7D;
+    transition: 1s;
+}
+
+main {
+    max-width: 700px;
+    margin: 24px auto;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+
+section {
+    background-color: #EAE6DF;
+    padding: 10px;
+    border: 1px #F6F5F3 solid;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px #BD8C7D;
+    max-width: 700px;
+    margin: 24px auto;
+}
+
+section:hover {
+    box-shadow: 0px 4px 18px #BD8C7D;
+    transition: 1s;
+}
+
+section h2 {
+    color: #4A3B32;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+
+#about img {
+    width: 120px;
+    height: 110px;
+    
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 1px solid #BD8C7D;
+    
+}
+
+#about p {
+    text-align: center;
+    color: #2e1209;
+}
+
+section ul, section li {
+    color: #2e1209;
+}
+
+#contact a {
+    color: #5C4D46;
+}
+
+.page-title {
+    color: #4A3B32;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    background-color: #EAE6DF;
+    padding: 8px 25px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 15px #BD8C7D;
+    
+}
+
+.page-title:hover{
+    box-shadow: 0px 2px 10px #BD8C7D;
+   
+
+}
+.skills-table {
+    background-color: #EAE6DF;
+    border: 1px #4A3B32 solid;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px #BD8C7D;
+}
+
+.skills-table tr {
+    color: #4A3B32;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-align: center;
+}
+
+.skills-table tr:first-child {
+    background-color: #816f64;
+    color: #EAE6DF;
+    font-size: 16px;
+}
+
+.skills-table th,.skills-table td {
+    border-radius: 6px;
+}
+
+.skills-table span {
+    display: inline-block;
+}
+
+.tech {
+    background-color: #caaf9f;
+    display: inline-block;
+    color: white;
+    border-radius: 20px;
+    padding: 4px 12px;
+}
+
+.soft {
+    background-color: #4A3B32;
+    display: inline-block;
+    color: white;
+    border-radius: 20px;
+    padding: 4px 12px;
+}
+
+.tech:hover{
+    background-color: #4A3B32;
+    transition: 1s; 
+    box-shadow: 0px 1px 5px #BD8C7D;
+}
+.soft:hover{
+    background-color: #caaf9f;
+    transition: 1s;
+    box-shadow: 0px 1px 5px #BD8C7D;
+}
+footer p {
+    color: #4A3B32;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    padding: 24px 34px;
+    background-color: #EAE6DF;
+    padding: 15px;
+    border: 1px #F6F5F3 solid;
+    max-width: 670px;
+    margin: 20px auto;
+    border-radius: 8px;
+   box-shadow:0px 4px 8px #BD8C7D;  
+}
+footer p:hover{
+     
+      background-color: #5C4D46;
+      color: #EAE6DF;
+      
+}
+body.card-page {
+    background-color: #f4f6fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-card {
+    max-width: 400px;
+    margin: 42px auto;
+    padding: 16px;
+    background-color: #ffffff;
+    border: 1px #d5dbe8 solid;
+    border-radius: 16px;
+    box-shadow: 0px 4px 8px #d5dbe8;
+}
+
+
+.profile-card:hover {
+    box-shadow: 0px 6px 16px rgba(10, 15, 31, .2);
+}
+
+.profile-head {
+    border-radius: 10px;
+    background-color: #0a0f1f;
+    padding: 29px 16px;
+    text-align: center;
+}
+
+.profile-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+}
+
+.profile-name {
+    color: #ffffff;
+    font-size: 26px;
+    margin: 14px 0;
+}
+
+.profile-role {
+    color: #22d3ee;
+    font-size: 14px;
+    margin: 0;
+}
+
+.profile-bio {
+    margin: 22px 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.profile-skills-title {
+    color: #5b6478;
+    font-size: 13px;
+    margin: 4px;
+}
+
+.profile-skills {
+    margin: 8px 4px 20px;
+}
+
+.profile-chip {
+    display: inline-block;
+    background-color: #d9f7fc;
+    padding: 11px 15px;
+    border-radius: 20px;
+}
+
+.profile-card hr {
+    color: #5b6478;
+}
+
+.profile-mail {
+    text-align: center;
+    color: #5b6478;
+}
