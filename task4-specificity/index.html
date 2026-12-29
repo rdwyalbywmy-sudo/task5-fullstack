@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 4 - Specificity</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    p { color: green; }/*green*/
+  </style>
+</head>
+<body>
+  <p>1. I am a normal paragraph</p><!--green <order> -->
+  <p class="alert">2. I have a class</p><!--orange-->
+  <p id="note" class="alert">3. I have an id and a class</p><!--purple <id> selector-->
+  <p class="alert" style="color: red">4. I have an inline style</p><!--red <inline> -->
+  <div class="box">
+    <p class="alert">5. I am inside a box</p><!--brown-->
+  </div>
+  <p class="info alert">6. I have two classes</p><!--green-->
+
+  <!-- Your predictions: 1=<green>  2=<orange>  3=<purple>  4=<red>  5=<brown>  6=green(I thought I should write the full class name) -->
+</body>
+</html>
